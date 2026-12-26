@@ -12,7 +12,7 @@ My goal is to understand not only Git commands but also how Git is used in profe
 
 | # | Topic | Status |
 |---|---|---|
-| 01 | Git Fundamentals | Completed |
+| 01 | [Git Fundamentals](docs/01-git-fundamentals/README.md) | Completed |
 | 02 | Branching & Merging | Completed |
 | 03 | [Git Reset](docs/03-git-reset/README.md) | Completed |
 | 04 | Git Revert | Completed |
