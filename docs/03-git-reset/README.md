@@ -174,3 +174,6 @@ git reset --hard HEAD~1
 ## 12. Key Takeaway
 
 `git reset` is a powerful tool for managing local Git history and staging changes. Always inspect your repository before using destructive options.
+
+
+[&larr; Back to Main README](../../README.md)
