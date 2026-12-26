@@ -14,7 +14,7 @@ My goal is to understand not only Git commands but also how Git is used in profe
 |---|---|---|
 | 01 | Git Fundamentals | Completed |
 | 02 | Branching & Merging | Completed |
-| 03 | [Git Reset] (docs/03-git-reset/README.md) | Completed |
+| 03 | [Git Reset](docs/03-git-reset/README.md) | Completed |
 | 04 | Git Revert | Completed |
 | 05 | Git Stash | Completed |
 | 06 | Git Rebase | Completed |
