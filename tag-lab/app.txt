@@ -2,3 +2,4 @@ Application started
 Login feature added
 Payment API added
 Login validation bug fixed
+Password validation improved
