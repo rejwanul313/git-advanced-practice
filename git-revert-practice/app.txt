@@ -1,0 +1,6 @@
+Application started
+<<<<<<< HEAD
+Payment feature added
+Login feature added
+=======
+>>>>>>> parent of 1c3baa9 (Add payment feature)

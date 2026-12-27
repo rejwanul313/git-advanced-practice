@@ -1,0 +1,5 @@
+Application started
+Payment API added
+Login form added
+Login button fixed
+Login validation updated
