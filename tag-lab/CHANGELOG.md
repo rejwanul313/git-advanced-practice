@@ -1,9 +1,19 @@
 # Changelog
 
 All notable changes to this project are documented here.
-## [1.0.0] - 2026-12-27
+
+## [1.1.0] - 2026-12-27
+
 ### Added
-- Login featue
+- Remember Me login feature.
+
+### Release
+- Added a backward-compatible login feature.
+
+## [1.0.0] - 2026-12-27
+
+### Added
+- Login feature.
 - Payment API.
 
 ### Fixed
