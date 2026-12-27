@@ -3,3 +3,4 @@ Login feature added
 Payment API added
 Login validation bug fixed
 Password validation improved
+Remember Me login feature added
