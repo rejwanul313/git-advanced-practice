@@ -20,7 +20,7 @@ My goal is to understand not only Git commands but also how Git is used in profe
 | 06 | Git Rebase | Completed |
 | 07 | Interactive Rebase | Completed |
 | 08 | Git Cherry-Pick | Completed |
-| 09 | Git Tag & Semantic Versioning | In Progress |
+| 09 | [Git Tag & Semantic Versioning](docs/09-git-tag-semver/README.md) | Completed |
 | 10 | Git Bisect | Upcoming |
 | 11 | Git Reflog | Upcoming |
 | 12 | Advanced Conflict Resolution | Upcoming |
